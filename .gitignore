@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.gemini/
+data/
+outputs/temp_*.wav
+
+# Personal docs, exam sheets, and local spreadsheets (kept local only)
+Docs/
+reports/
+DeepLearning_Sabtu.xlsx
+WhatsApp Image*
+~$*.doc
+~$*.docx
+~$*.pptx
